@@ -1,7 +1,7 @@
 ## Welcome to the FameBot wiki!
 
 Here you can find in depth info on topics like
-+ What this project is.
++ [What this project is.](https://github.com/thomas-crane/famebot/wiki#what-is-this-project)
 + How to install and use this software.
 + [An overview of the project including the structure.](https://github.com/thomas-crane/famebot/wiki/Project-overview)
 + How the software works and what each component is responsible for.
