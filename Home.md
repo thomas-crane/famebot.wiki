@@ -1,4 +1,4 @@
-## Welcome to the FameBot wiki!
+# Welcome to the FameBot wiki!
 
 Here you can find in depth info on topics like
 + [What this project is.](https://github.com/thomas-crane/famebot/wiki#what-is-this-project)
