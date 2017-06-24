@@ -32,7 +32,7 @@ This stops the bot and clears all lists used by the bot.
 This starts the bot. It checks if the current map is the nexus and if auto connect is enabled. If that is the case the bot will attempt to connect to the fullest realm. Otherwise it will just activate the bot.
 #### `private async void PressPlay(){ ... }`
 This is the method which is responsible for pressing the play button. First the method checks if the bot and auto connect are enabled and if the client is connected. If the client is not connected `ScreenToClient(...)` is called to convert a point in screen space to a point in a space relative to the client window. `SendMessage(...)` is then called to click and release the mouse. The coordinates are packed in to the `lParam` parameter of `SendMessage(...)` where the y-coordinate is represented by the higher-order 16 bits and the x-coordinate is represented by the lower-order 16 bits.
-#### private void OnUpdate(Client client, Packet p){ ... }
+#### `private void OnUpdate(Client client, Packet p){ ... }`
 This method is called every time an `UPDATE` packet is intercepted.
 + `foreach(Entity obj in packet.NewObjs){ ... }` - this loop updates all player positions, portals, enemies and rocks on the map.
 + `foreach (int dropId in packet.Drops){ ... }` - this loop removes old player positions, portals and enemies.
