@@ -9,6 +9,8 @@ These are the methods implemented from the `IPlugin` interface.
 #### `#region Keys ... #endregion`
 This region has 4 bool properties for each key. When the property is set, `SendMessage(...)` will potentially be called in order to simulate a keypress by sending the keycode as the `wParam` to the flash players window handle (`hWnd`). The key changed event is also invoked in order to update the GUI when a key changes.
 #### `#region WINAPI ... #endregion`
+> Note: As of version 1.0.64 these methods have been moved to `WinApi.cs` in the `Services/` folder.
+
 These are methods which are platform invoked from the Windows API.
 + `GetForegroundWindow()` is used to bind the bot to the client.
 + `SendMessage(...)` is used for keyboard input simulation as well as some GUI functionality.
